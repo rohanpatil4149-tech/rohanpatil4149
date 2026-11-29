@@ -46,5 +46,17 @@ and building real-world projects.
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohanpatil4149-tech)
 
 ---
+---
 
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rohanpatil4149-tech&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rohanpatil4149-tech&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=rohanpatil4149-tech&theme=tokyonight)
 ⭐️ From Rohan Patil
